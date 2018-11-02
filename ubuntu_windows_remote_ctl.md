@@ -4,7 +4,9 @@
     参考  
 	“https://help.ubuntu.com/lts/serverguide/openssh-server.html.en”  “https://www.jianshu.com/p/b3db78fdd745”  
     **install**： 
-	sudo apt-get install openssh-server  
+    
+    sudo apt-get install openssh-server  
+    
     **config**:  
 	sudo vim /etc/ssh/sshd_config
 	打开这个配置文件后，找到配置项PermitRootLogin，当前的设置是prohibit-password。
