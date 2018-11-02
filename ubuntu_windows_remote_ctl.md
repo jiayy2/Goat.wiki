@@ -44,8 +44,8 @@ PermitRootLogin prohibit-password**
 	
 这个命令会断开远程连接同时清空 remote_folder 目录。  
 
-###二、Xshell (windows)  
+### 二、Xshell (windows)  
 
-###三、Filzila  
+### 三、Filzila  
 
-###四、MobaXterm (windows)
+### 四、MobaXterm (windows)
