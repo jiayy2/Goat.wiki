@@ -1,6 +1,6 @@
 # ubuntu/windows 远程、多机开发配置  
 ## 一、ssh-server/sshfs  
-参考:  	
+参考:  
 	“https://help.ubuntu.com/lts/serverguide/openssh-server.html.en”  
 	“https://www.jianshu.com/p/b3db78fdd745”
 ###  1、服务器  	
@@ -30,4 +30,16 @@ PermitRootLogin prohibit-password**
 	
 	sudo apt-get install sshfs fuse
 	
-
+**config**:  
+	
+	sudo groupadd fuse  
+	sudo gpasswd -a "$USER" fuse  
+	mkdir ~/remote_folder  
+	sshfs -o idmap=user username@ip.address:/remote/file/system/ ~/remote_folder
+	
+输入远程用户密码，登录成功后远程文件系统就会被挂载到之前创建的 ~/remote_folder 目录。  
+××卸载××
+	
+	sudo umount ~/remote_folder
+	
+这个命令会断开远程连接同时清空 remote_folder 目录。
