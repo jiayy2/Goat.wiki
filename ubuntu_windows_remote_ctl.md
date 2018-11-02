@@ -3,9 +3,9 @@
 ###  1、服务器  
 参考:  
 	
-“https://help.ubuntu.com/lts/serverguide/openssh-server.html.en”  “https://www.jianshu.com/p/b3db78fdd745”  
+	“https://help.ubuntu.com/lts/serverguide/openssh-server.html.en”  “https://www.jianshu.com/p/b3db78fdd745”  
 	
-    **install**： 
+**install**： 
     
 sudo apt-get install openssh-server   
     **config**:  
