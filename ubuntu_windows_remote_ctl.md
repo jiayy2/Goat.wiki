@@ -1,5 +1,5 @@
 # ubuntu/windows 远程、多机开发配置  
-## 一、ssh-server/sshfs  
+## 一、ssh-server/sshfs (ubuntu)  
 参考:  
 	“https://help.ubuntu.com/lts/serverguide/openssh-server.html.en”  
 	“https://www.jianshu.com/p/b3db78fdd745”
@@ -43,3 +43,8 @@ PermitRootLogin prohibit-password**
 	sudo umount ~/remote_folder
 	
 这个命令会断开远程连接同时清空 remote_folder 目录。
+###二、Xshell (windows)  
+
+###三、Filzila  
+
+###四、MobaXterm (windows)
