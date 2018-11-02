@@ -38,11 +38,12 @@ PermitRootLogin prohibit-password**
 	sshfs -o idmap=user username@ip.address:/remote/file/system/ ~/remote_folder
 	
 输入远程用户密码，登录成功后远程文件系统就会被挂载到之前创建的 ~/remote_folder 目录。  
-××卸载××
+**卸载**
 	
 	sudo umount ~/remote_folder
 	
-这个命令会断开远程连接同时清空 remote_folder 目录。
+这个命令会断开远程连接同时清空 remote_folder 目录。  
+
 ###二、Xshell (windows)  
 
 ###三、Filzila  
